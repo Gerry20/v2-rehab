@@ -35,11 +35,12 @@ window.SITE = {
 
   /* --- Clinic ------------------------------------------------------------ */
   clinic: {
-    line1:   "V2 Rehab",                           // TODO  building / unit
-    line2:   "Street name, Area",                  // TODO
+    // Address card stays hidden until line2 (street / area) is filled in.
+    line1:   "",                                   // TODO  building / unit
+    line2:   "",                                   // TODO  street, area
     city:    "Vellore",
     state:   "Tamil Nadu",
-    pincode: "632004",                             // TODO
+    pincode: "",                                   // TODO
     // Paste the src="..." URL from Google Maps > Share > Embed a map.
     mapEmbed: "",                                  // TODO (leave "" to hide map)
     // Google Maps / Business Profile link for the "Get directions" button.
@@ -47,12 +48,10 @@ window.SITE = {
   },
 
   /* --- Hours -------------------------------------------------------------
-     Shown as-is. Use "Closed" for days off.                                 */
-  hours: [
-    { d: "Monday – Friday", t: "7:00 AM – 8:00 PM" },   // TODO
-    { d: "Saturday",        t: "7:00 AM – 2:00 PM" },   // TODO
-    { d: "Sunday",          t: "Home visits only"   }   // TODO
-  ],
+     Shown as-is. Use "Closed" for days off. The Hours card stays hidden
+     while this list is empty. Fill in confirmed hours, for example:
+       { d: "Monday – Friday", t: "<confirmed hours>" }                      */
+  hours: [],                                       // TODO
 
   /* --- Fees --------------------------------------------------------------
      Leave any value as "" to hide that row. Indian patients expect to see

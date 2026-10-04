@@ -82,6 +82,15 @@
     });
   }
 
+  // Address and hours only show once they are real: the street line and at
+  // least one hours row must be filled in config.js.
+  function toggleAddressAndHours() {
+    var addr = document.getElementById("addrCard");
+    var hrs = document.getElementById("hoursCard");
+    if (addr) addr.hidden = !(S.clinic && S.clinic.line2);
+    if (hrs) hrs.hidden = !(S.hours && S.hours.length);
+  }
+
   function buildAreas() {
     var wrap = document.getElementById("areaChips");
     if (!wrap || !S.homeVisitAreas) return;
@@ -312,6 +321,7 @@
   document.addEventListener("DOMContentLoaded", function () {
     wireLinks();
     buildHours();
+    toggleAddressAndHours();
     buildAreas();
     toggleFees();
     toggleRating();
