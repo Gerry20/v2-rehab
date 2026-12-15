@@ -36,7 +36,7 @@ css/styles.css     — all styling (single file, CSS variables for theming)
 js/config.js       — every editable fact: phone, address, hours, fees, links
 js/i18n.js          — English + Tamil copy (edit translations here)
 js/app.js           — behaviour: nav, language switch, form, WhatsApp links
-img/logo-mark.svg   — redrawn V2 Rehab badge (favicon + header + footer)
+img/logo.png        — V2 Rehab logo, flattened from a photo of the wall sign
 ```
 
 ## Common edits
