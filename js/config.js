@@ -17,7 +17,8 @@ window.SITE = {
   // Left blank on purpose: the About section and trust strip now hide every
   // credentials/years/alumni row until this is filled in, instead of
   // showing a guessed value. Fill in and the matching row appears.
-  credentials:   "",                               // TODO
+  // As printed on his business card ("BPT ,MIAP ,BSC psychology").
+  credentials:   "BPT, MIAP, BSc Psychology",
   // Tamil Nadu Physiotherapy Council registration number. Optional, but it is
   // the single strongest trust signal you can put on an Indian clinic site.
   regNumber:     "",                               // TODO (leave "" to hide)
