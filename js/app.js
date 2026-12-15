@@ -131,6 +131,9 @@
       var el = document.getElementById(id);
       if (el) el.hidden = !rows[id];
     });
+    // Without years, rating or training the strip is only filler counts.
+    var trust = document.querySelector(".trust");
+    if (trust) trust.hidden = !(S.yearsExperience || S.googleRating || S.alumniOf);
   }
 
   function setupMap() {

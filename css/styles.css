@@ -31,7 +31,7 @@
   /* Space */
   --wrap: 1140px;
   --gut:  24px;
-  --sec:  104px;
+  --sec:  80px;
 
   --r-sm: 8px;
   --r:    14px;
@@ -85,6 +85,8 @@ ul { list-style: none; padding: 0; }
 .wrap { width: 100%; max-width: var(--wrap); margin-inline: auto; padding-inline: var(--gut); }
 .section { padding-block: var(--sec); }
 .section--tight { padding-block: 72px; }
+.section--join { padding-top: 0; }
+.trust[hidden] { display: none; }
 .section--dark { background: var(--ink); color: var(--on-dark); }
 .section--alt  { background: var(--paper-2); }
 
@@ -105,7 +107,7 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 800; line-height: 1.1
 .lede  { font-size: 1.12rem; color: var(--text-2); max-width: 62ch; margin-top: 18px; }
 .section--dark .lede { color: var(--on-dark-2); }
 
-.sec-head { margin-bottom: 56px; }
+.sec-head { margin-bottom: 40px; }
 .sec-head--split {
   display: grid; grid-template-columns: 1fr minmax(0, 420px);
   gap: 40px; align-items: end;
@@ -248,7 +250,7 @@ html[lang="ta"] .hdr__act { margin-left: auto; }
 .hero {
   position: relative; color: var(--on-dark);
   /* dark wash keeps the white text readable over the photo */
-  background: linear-gradient(rgba(11,11,12,.80), rgba(11,11,12,.92)),
+  background: linear-gradient(90deg, rgba(11,11,12,.94) 0%, rgba(11,11,12,.80) 48%, rgba(11,11,12,.42) 100%),
               url(../img/clinic-hall.jpg) center 62% / cover var(--ink);
   padding-block: 168px 104px; overflow: hidden;
 }
@@ -256,11 +258,6 @@ html[lang="ta"] .hdr__act { margin-left: auto; }
   content: ""; position: absolute; width: 900px; height: 900px;
   top: -420px; right: -240px; pointer-events: none;
   background: radial-gradient(circle, rgba(216,31,38,.30) 0%, rgba(216,31,38,.07) 42%, transparent 68%);
-}
-.hero::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background-image: repeating-linear-gradient(115deg,
-    rgba(255,255,255,.028) 0 1px, transparent 1px 7px);
 }
 .hero__in { position: relative; z-index: 2; max-width: 900px; }
 .hero h1 {
@@ -326,14 +323,6 @@ html[lang="ta"] .hdr__act { margin-left: auto; }
 .card__ico svg { width: 26px; height: 26px; }
 .card h3 { font-size: 1.22rem; margin-bottom: 12px; }
 .card p { color: var(--text-2); font-size: .97rem; }
-.card__list { margin-top: 18px; display: grid; gap: 9px; }
-.card__list li {
-  position: relative; padding-left: 20px; font-size: .92rem; color: var(--text-2);
-}
-.card__list li::before {
-  content: ""; position: absolute; left: 0; top: 10px;
-  width: 7px; height: 7px; border-radius: 2px; background: var(--red);
-}
 
 /* --- Where (clinic vs home) ----------------------------------------------- */
 .where {
@@ -353,7 +342,7 @@ html[lang="ta"] .hdr__act { margin-left: auto; }
 }
 
 .where--accent { background: var(--ink); border-color: var(--ink); color: var(--on-dark); }
-.where--accent .where__body, .where--accent .card__list li { color: var(--on-dark-2); }
+.where--accent .where__body { color: var(--on-dark-2); }
 .where--accent .where__meta { border-color: var(--line-dark); }
 .where__tag {
   align-self: flex-start; font-family: var(--display); font-size: .72rem;
@@ -570,7 +559,7 @@ html[lang="ta"] .logo__name { font-size: 1rem; }
 
 /* --- Responsive ----------------------------------------------------------- */
 @media (max-width: 1040px) {
-  :root { --sec: 80px; }
+  :root { --sec: 64px; }
   .grid-4 { grid-template-columns: repeat(2, 1fr); }
   .steps  { grid-template-columns: repeat(2, 1fr); gap: 34px 20px; }
   .about  { grid-template-columns: 320px 1fr; gap: 42px; }
@@ -584,6 +573,9 @@ html[lang="ta"] .logo__name { font-size: 1rem; }
   .hdr__act .lang { order: -1; }
   .hdr__act .btn { display: none; }
   .hdr { background: rgba(11,11,12,.9); backdrop-filter: blur(14px); }
+  /* narrow screens: text spans the full width, so the wash is even */
+  .hero { background: linear-gradient(rgba(11,11,12,.82), rgba(11,11,12,.88)),
+                      url(../img/clinic-hall.jpg) center 62% / cover var(--ink); }
 
   .sec-head--split { grid-template-columns: 1fr; gap: 20px; align-items: start; }
   .grid-2, .cond, .about { grid-template-columns: 1fr; }
@@ -594,7 +586,7 @@ html[lang="ta"] .logo__name { font-size: 1rem; }
 }
 
 @media (max-width: 560px) {
-  :root { --gut: 20px; --sec: 64px; }
+  :root { --gut: 20px; --sec: 48px; }
   body { font-size: 16px; }
   .hero { padding-block: 140px 80px; }
   .hero__cta { gap: 12px; }

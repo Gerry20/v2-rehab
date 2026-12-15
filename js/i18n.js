@@ -47,27 +47,15 @@ en: {
 
   "services.c1.h": "Sports Injury & Performance",
   "services.c1.p": "Return-to-play rehab, strength & conditioning, taping and pre-season screening for athletes and weekend players alike.",
-  "services.c1.l1": "Ligament & muscle injury rehab",
-  "services.c1.l2": "Return-to-sport progressions",
-  "services.c1.l3": "Strength & mobility programming",
 
   "services.c2.h": "Ortho & Post-Surgical Rehab",
   "services.c2.p": "Structured recovery after joint, ligament or spine surgery, and hands-on management of fractures and joint pain.",
-  "services.c2.l1": "Post-op knee, shoulder & spine",
-  "services.c2.l2": "Fracture & joint-replacement rehab",
-  "services.c2.l3": "Manual therapy",
 
   "services.c3.h": "Neuro Rehabilitation",
   "services.c3.p": "Gait retraining and functional recovery work for stroke, and other neurological conditions affecting movement.",
-  "services.c3.l1": "Stroke & neuro recovery",
-  "services.c3.l2": "Gait & balance retraining",
-  "services.c3.l3": "Functional mobility training",
 
   "services.c4.h": "General Musculoskeletal Pain",
   "services.c4.p": "Back and neck pain, posture correction for desk workers, and everyday joint or muscle pain that's been ignored too long.",
-  "services.c4.l1": "Back & neck pain",
-  "services.c4.l2": "Posture & desk-job correction",
-  "services.c4.l3": "Chronic joint pain management",
 
   "gallery.eyebrow": "The clinic",
   "gallery.h2": "Inside V2 Rehab",
@@ -216,27 +204,15 @@ ta: {
 
   "services.c1.h": "ஸ்போர்ட்ஸ் காயம் & பெர்ஃபார்மன்ஸ்",
   "services.c1.p": "விளையாட்டுக்குத் திரும்புவதற்கான ரிஹேப், ஸ்ட்ரெங்த் & கண்டிஷனிங், டேப்பிங் மற்றும் சீசனுக்கு முன் ஸ்கிரீனிங் — வீரர்களுக்கும், வாரயிறுதி விளையாடுபவர்களுக்கும்.",
-  "services.c1.l1": "லிகமெண்ட் & தசை காயம் ரிஹேப்",
-  "services.c1.l2": "விளையாட்டுக்குத் திரும்பும் படிநிலைத் திட்டம்",
-  "services.c1.l3": "ஸ்ட்ரெங்த் & மொபிலிட்டி புரோகிராம்",
 
   "services.c2.h": "ஆர்த்தோ & அறுவை சிகிச்சைக்குப் பின் ரிஹேப்",
   "services.c2.p": "மூட்டு, லிகமெண்ட் அல்லது முதுகெலும்பு அறுவை சிகிச்சைக்குப் பின் ஒழுங்கமைக்கப்பட்ட ரிகவரி, மற்றும் எலும்பு முறிவு, மூட்டு வலிக்கான மேனுவல் தெரபி.",
-  "services.c2.l1": "முழங்கால், தோள்பட்டை, முதுகெலும்பு அறுவை சிகிச்சைக்குப் பின்",
-  "services.c2.l2": "எலும்பு முறிவு & ஜாயிண்ட் ரீப்ளேஸ்மெண்ட் ரிஹேப்",
-  "services.c2.l3": "மேனுவல் தெரபி",
 
   "services.c3.h": "நரம்பியல் (Neuro) ரிஹேப்",
   "services.c3.p": "பக்கவாதம் (stroke) மற்றும் நடையை பாதிக்கும் பிற நரம்பியல் நிலைகளுக்கு நடை பயிற்சி மற்றும் செயல்பாட்டு ரிகவரி.",
-  "services.c3.l1": "பக்கவாதம் & நரம்பியல் ரிகவரி",
-  "services.c3.l2": "நடை & பாலன்ஸ் பயிற்சி",
-  "services.c3.l3": "செயல்பாட்டு நடமாட்டப் பயிற்சி",
 
   "services.c4.h": "பொதுவான தசை-மூட்டு வலி",
   "services.c4.p": "முதுகு, கழுத்து வலி, டெஸ்க் வேலை செய்பவர்களுக்கான போஸ்சர் திருத்தம், நீண்ட நாள் புறக்கணிக்கப்பட்ட மூட்டு/தசை வலி.",
-  "services.c4.l1": "முதுகு & கழுத்து வலி",
-  "services.c4.l2": "போஸ்சர் & டெஸ்க்-ஜாப் திருத்தம்",
-  "services.c4.l3": "நீண்டகால மூட்டு வலி மேலாண்மை",
 
   "gallery.eyebrow": "கிளினிக்",
   "gallery.h2": "V2 Rehab கிளினிக்கின் உள்ளே",
