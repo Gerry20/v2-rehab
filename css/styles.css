@@ -246,7 +246,10 @@ html[lang="ta"] .hdr__act { margin-left: auto; }
 
 /* --- Hero ----------------------------------------------------------------- */
 .hero {
-  position: relative; background: var(--ink); color: var(--on-dark);
+  position: relative; color: var(--on-dark);
+  /* dark wash keeps the white text readable over the photo */
+  background: linear-gradient(rgba(11,11,12,.80), rgba(11,11,12,.92)),
+              url(../img/clinic-hall.jpg) center 62% / cover var(--ink);
   padding-block: 168px 104px; overflow: hidden;
 }
 .hero::before {
@@ -337,6 +340,18 @@ html[lang="ta"] .hdr__act { margin-left: auto; }
   border: 1px solid var(--line); border-radius: var(--r-lg);
   padding: 38px 34px; background: var(--paper); display: flex; flex-direction: column;
 }
+.where__img { width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; border-radius: var(--r); margin-bottom: 26px; }
+
+/* --- Gallery -------------------------------------------------------------- */
+.gallery { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.gallery img { width: 100%; height: auto; aspect-ratio: 3/4; object-fit: cover; border-radius: var(--r); }
+@media (max-width: 860px) {
+  /* five portraits do not tile on a phone: swipe them instead */
+  .gallery { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 62%;
+             overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .gallery img { scroll-snap-align: start; }
+}
+
 .where--accent { background: var(--ink); border-color: var(--ink); color: var(--on-dark); }
 .where--accent .where__body, .where--accent .card__list li { color: var(--on-dark-2); }
 .where--accent .where__meta { border-color: var(--line-dark); }
@@ -410,7 +425,7 @@ html[lang="ta"] .hdr__act { margin-left: auto; }
   content: "V2"; font-family: var(--display); font-weight: 800;
   font-size: clamp(5rem, 14vw, 9rem); color: rgba(255,255,255,.05); line-height: 1;
 }
-.about__photo img { width: 100%; height: 100%; object-fit: cover; position: relative; z-index: 1; }
+.about__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
 .about__badge { position: absolute; right: -26px; bottom: -26px; width: 116px; height: 116px; }
 .about__badge svg { width: 100%; height: 100%; filter: drop-shadow(0 12px 30px rgba(0,0,0,.4)); }
 

@@ -69,6 +69,9 @@ en: {
   "services.c4.l2": "Posture & desk-job correction",
   "services.c4.l3": "Chronic joint pain management",
 
+  "gallery.eyebrow": "The clinic",
+  "gallery.h2": "Inside V2 Rehab",
+
   "where.eyebrow": "How treatment happens",
   "where.h2": "Come to the clinic, or have Vignesh come to you",
   "where.clinic.tag": "At the Clinic",
@@ -234,6 +237,9 @@ ta: {
   "services.c4.l1": "முதுகு & கழுத்து வலி",
   "services.c4.l2": "போஸ்சர் & டெஸ்க்-ஜாப் திருத்தம்",
   "services.c4.l3": "நீண்டகால மூட்டு வலி மேலாண்மை",
+
+  "gallery.eyebrow": "கிளினிக்",
+  "gallery.h2": "V2 Rehab கிளினிக்கின் உள்ளே",
 
   "where.eyebrow": "சிகிச்சை எப்படி நடைபெறும்",
   "where.h2": "கிளினிக்குக்கு வாருங்கள், அல்லது வினேஷை உங்கள் வீட்டுக்கு அழையுங்கள்",
