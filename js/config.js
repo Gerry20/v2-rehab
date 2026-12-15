@@ -36,11 +36,12 @@ window.SITE = {
   /* --- Clinic ------------------------------------------------------------ */
   clinic: {
     // Address card stays hidden until line2 (street / area) is filled in.
-    line1:   "",                                   // TODO  building / unit
-    line2:   "",                                   // TODO  street, area
+    // From the clinic's printed business card.
+    line1:   "Shop 18, Basement Floor",
+    line2:   "1st East Main Road, opp. Millenium Plaza, Gandhi Nagar",
     city:    "Vellore",
     state:   "Tamil Nadu",
-    pincode: "",                                   // TODO
+    pincode: "632006",
     // Paste the src="..." URL from Google Maps > Share > Embed a map.
     mapEmbed: "",                                  // TODO (leave "" to hide map)
     // Google Maps / Business Profile link for the "Get directions" button.
